@@ -1,0 +1,1 @@
+Erro ao acessar https://repositorio.ufba.br/oai/request: HTTPSConnectionPool(host='repositorio.ufba.br', port=443): Max retries exceeded with url: /oai/request?verb=Identify (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7f92c8a37ad0>, 'Connection to repositorio.ufba.br timed out. (connect timeout=30)'))
