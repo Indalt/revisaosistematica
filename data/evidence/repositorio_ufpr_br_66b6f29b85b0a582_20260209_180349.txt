@@ -1,0 +1,1 @@
+Erro ao acessar https://repositorio.ufpr.br/oai/request: 405 Client Error: Not Allowed for url: https://repositorio.ufpr.br/oai/request?verb=Identify

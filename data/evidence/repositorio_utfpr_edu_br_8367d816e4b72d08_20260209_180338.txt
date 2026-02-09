@@ -1,0 +1,1 @@
+Erro ao acessar https://repositorio.utfpr.edu.br/oai/request: HTTPSConnectionPool(host='repositorio.utfpr.edu.br', port=443): Max retries exceeded with url: /oai/request?verb=Identify (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7f92c8713620>, 'Connection to repositorio.utfpr.edu.br timed out. (connect timeout=30)'))
